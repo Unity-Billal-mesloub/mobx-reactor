@@ -1,5 +1,5 @@
 <p align='center'>
-  <img src='https://github.com/Unity-Billal-mesloub/mobx-reactor/blob/master/logo.png?raw=true' width='400'/><br/>
+  <img src='https://github.com/Unity-Billal-mesloub/mobx-reactor/blob/main/logo.png?raw=true' width='400'/><br/>
   <b>EXPERIMENTAL &mdash; WORK-IN-PROGRESS</b>
 </p>
 
