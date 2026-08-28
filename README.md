@@ -1,5 +1,5 @@
 <p align='center'>
-  <img src='https://github.com/amsb/mobx-reactor/blob/master/logo.png?raw=true' width='400'/><br/>
+  <img src='https://github.com/Unity-Billal-mesloub/mobx-reactor/blob/master/logo.png?raw=true' width='400'/><br/>
   <b>EXPERIMENTAL &mdash; WORK-IN-PROGRESS</b>
 </p>
 
@@ -100,8 +100,6 @@ The `@action(type)` decorator declares that the decorated method responds to the
 ### Actions
 
 Action handlers may be execute immediately when declared as a regular function or asynchronously when the action handler is defined as a generator function.
-
-> Currently, decorators and generator methods are not cooperating syntactically, but this should be resolved as [the decorator specification is refined and babel incorporates those improvements](https://github.com/babel/babylon/pull/14). The examples show how you can return a bound generator function until the syntactic convenience is available.
 
 #### Generator Actions
 
